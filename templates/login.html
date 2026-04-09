@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="max-w-md mx-auto bg-white p-6 rounded-xl shadow">
+    <h2 class="text-xl mb-4">Admin Login</h2>
+
+    <form method="POST" class="space-y-4">
+        <input name="username" placeholder="Username" class="w-full p-2 border rounded">
+        <input type="password" name="password" placeholder="Password" class="w-full p-2 border rounded">
+
+        <button class="w-full bg-blue-400 text-white p-2 rounded">
+            Login
+        </button>
+    </form>
+</div>
+
+{% endblock %}

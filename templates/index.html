@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="max-w-xl mx-auto bg-white p-6 rounded-2xl shadow">
+    <h1 class="text-2xl font-bold mb-4 text-pink-500">Super Mini</h1>
+
+    <form method="POST" class="space-y-4">
+
+        <input name="name" placeholder="ชื่อ-นามสกุล" class="w-full p-2 border rounded">
+
+        <input name="phone" placeholder="เบอร์โทร" class="w-full p-2 border rounded">
+
+        <input name="email" placeholder="อีเมล" class="w-full p-2 border rounded">
+
+        <select name="customer_type" class="w-full p-2 border rounded">
+            <option>สนใจสินค้า</option>
+            <option>สอบถามบริการ</option>
+        </select>
+
+        <textarea name="note" placeholder="หมายเหตุ" class="w-full p-2 border rounded"></textarea>
+
+        <button class="w-full bg-pink-400 text-white p-2 rounded hover:bg-pink-500">
+            บันทึกข้อมูล
+        </button>
+
+    </form>
+</div>
+
+{% endblock %}

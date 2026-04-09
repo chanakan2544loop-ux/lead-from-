@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="bg-white p-6 rounded-xl shadow">
+    <div class="flex justify-between mb-4">
+        <h2 class="text-xl font-bold">Dashboard</h2>
+        <a href="/logout" class="text-red-500">Logout</a>
+    </div>
+
+    <form method="GET" class="mb-4">
+        <input name="search" placeholder="ค้นหาชื่อ..." class="p-2 border rounded">
+        <button class="bg-gray-200 p-2 rounded">ค้นหา</button>
+    </form>
+
+    <table class="w-full border">
+        <tr class="bg-gray-100">
+            <th>ชื่อ</th>
+            <th>เบอร์</th>
+            <th>อีเมล</th>
+            <th>ประเภท</th>
+            <th>หมายเหตุ</th>
+        </tr>
+
+        {% for c in customers %}
+        <tr class="border-t">
+            <td>{{ c.name }}</td>
+            <td>{{ c.phone }}</td>
+            <td>{{ c.email }}</td>
+            <td>{{ c.customer_type }}</td>
+            <td>{{ c.note }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+</div>
+
+{% endblock %}
